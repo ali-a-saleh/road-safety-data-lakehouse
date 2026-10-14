@@ -1,4 +1,9 @@
 # Byte-compiled / optimized / DLL files
+.python/
+.uv-cache/
+assignment-extracted.txt
+assign1/data/
+assign1/lakehouse/
 __pycache__/
 *.py[cod]
 *$py.class

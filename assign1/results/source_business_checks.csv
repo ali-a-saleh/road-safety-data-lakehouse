@@ -1,0 +1,5 @@
+check,issues
+duplicate collision IDs (excess),0
+invalid or blank dates,0
+dates outside 2024,0
+nonpositive casualty counts,0

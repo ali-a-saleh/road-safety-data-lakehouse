@@ -1,0 +1,10 @@
+rejection_reason,rows
+date outside batch month,1
+duplicate key within batch; all copies quarantined,2
+invalid casualty count,2
+invalid date or year,1
+invalid police code,1
+invalid road code,1
+invalid severity,1
+invalid speed code,1
+missing collision key; inconsistent collision key,1

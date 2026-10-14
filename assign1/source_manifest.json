@@ -1,0 +1,16 @@
+{
+  "collisions_2024.csv": {
+    "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-collision-2024.csv",
+    "accessed_at_utc": "2026-10-14T07:57:19.019457+00:00",
+    "bytes": 19208488,
+    "sha256": "32a78f4662e309160f37b1ea2b82017e85e07b62a022d680da7140e88706a17c",
+    "access_date_note": "Initial project download timestamp recovered from local file modification time."
+  },
+  "data_guide.xlsx": {
+    "url": "https://assets.publishing.service.gov.uk/media/6ab2a71d997a4b2950cced58/dft-road-casualty-statistics-road-safety-open-dataset-data-guide-2025.xlsx",
+    "accessed_at_utc": "2026-10-14T07:57:20.047195+00:00",
+    "bytes": 85112,
+    "sha256": "51b08606ef3dad1ae5d4c8726241b022fc8e4bbdc910ef0e5cc2fb92b054fc12",
+    "access_date_note": "Initial project download timestamp recovered from local file modification time."
+  }
+}

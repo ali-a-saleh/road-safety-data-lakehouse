@@ -1,0 +1,19 @@
+{
+  "all_notebook_cells_executed": true,
+  "notebook_errors": 0,
+  "embedded_png_outputs": 5,
+  "reflection_words": 254,
+  "gold_query_totals_reconcile": true,
+  "pk_fk_violations": 0,
+  "synthetic_input_rows": 14,
+  "synthetic_valid_rows": 3,
+  "synthetic_quarantined_rows": 11,
+  "monthly_batches": 12,
+  "same_date_rerun_no_duplicates": true,
+  "other_batches_unchanged": true,
+  "cross_batch_duplicate_quarantined": true,
+  "malformed_fractional_count_rejected": true,
+  "whitespace_standardized": true,
+  "failed_batch_all_layers_rolled_back": true,
+  "corrected_batch_replaces_only_selected_date": true
+}

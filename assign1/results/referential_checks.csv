@@ -1,0 +1,11 @@
+check,violations
+dim_date PK null/duplicate violations,0
+dim_location PK null/duplicate violations,0
+dim_road PK null/duplicate violations,0
+dim_severity PK null/duplicate violations,0
+fact_collision PK null/duplicate violations,0
+fact -> dim_date FK violations,0
+fact -> dim_location FK violations,0
+fact -> dim_road FK violations,0
+fact -> dim_severity FK violations,0
+Silver/Gold row and additive-measure reconciliation,0

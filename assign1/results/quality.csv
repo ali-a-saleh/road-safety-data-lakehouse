@@ -1,0 +1,2 @@
+bronze_rows,silver_valid_rows,quarantined_rows,duplicate_excess_rows,duplicate_affected_rows,silver_duplicate_excess_rows,null_key,null_date,null_severity,null_casualty_count,null_police,unknown_road,unknown_speed,unknown_area
+100927,100927,0,0,0,0,0,0,0,0,0,2568,3,3

@@ -1,0 +1,37 @@
+road_type,speed_label,speed_limit_mph,collisions,fatal_or_serious_collisions,fatal_or_serious_pct
+Single carriageway,Unknown/missing,0,2,1,50.0
+Unknown/missing,Unknown/missing,0,1,0,0.0
+Dual carriageway,20 mph,20,1366,334,24.45
+One way street,20 mph,20,1389,261,18.79
+Roundabout,20 mph,20,725,102,14.07
+Single carriageway,20 mph,20,13776,3134,22.75
+Slip road,20 mph,20,264,37,14.02
+Unknown/missing,20 mph,20,1361,85,6.25
+Dual carriageway,30 mph,30,3955,828,20.94
+One way street,30 mph,30,791,138,17.45
+Roundabout,30 mph,30,3395,532,15.67
+Single carriageway,30 mph,30,40536,9963,24.58
+Slip road,30 mph,30,475,81,17.05
+Unknown/missing,30 mph,30,1105,87,7.87
+Dual carriageway,40 mph,40,2589,594,22.94
+One way street,40 mph,40,22,3,13.64
+Roundabout,40 mph,40,1013,187,18.46
+Single carriageway,40 mph,40,5106,1558,30.51
+Slip road,40 mph,40,187,31,16.58
+Unknown/missing,40 mph,40,32,5,15.63
+Dual carriageway,50 mph,50,1439,300,20.85
+One way street,50 mph,50,7,2,28.57
+Roundabout,50 mph,50,353,65,18.41
+Single carriageway,50 mph,50,2739,917,33.48
+Slip road,50 mph,50,125,13,10.4
+Unknown/missing,50 mph,50,15,6,40.0
+Dual carriageway,60 mph,60,599,157,26.21
+One way street,60 mph,60,15,2,13.33
+Roundabout,60 mph,60,487,107,21.97
+Single carriageway,60 mph,60,11459,4086,35.66
+Slip road,60 mph,60,122,29,23.77
+Unknown/missing,60 mph,60,27,9,33.33
+Dual carriageway,70 mph,70,4723,1259,26.66
+Roundabout,70 mph,70,231,48,20.78
+Slip road,70 mph,70,469,101,21.54
+Unknown/missing,70 mph,70,27,7,25.93

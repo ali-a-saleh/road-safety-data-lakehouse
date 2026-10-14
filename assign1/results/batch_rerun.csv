@@ -1,0 +1,2 @@
+rerun_load_date,rows_read,gold_rows_before,gold_rows_after,unique_keys_after,other_month_fact_rows_unchanged
+2024-06-30,9064,100927,100927,100927,True
