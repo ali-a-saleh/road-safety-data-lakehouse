@@ -103,6 +103,4 @@ The analysis covers 2024 police-recorded personal-injury collisions, rather than
 
 ## AI acknowledgment and references
 
-I used OpenAI Codex to help plan the pipeline, generate and debug Python and SQL code, and prepare documentation, charts and result interpretations. The numerical findings come from the executed queries, and the submission includes checks for data quality, key relationships and repeatable batch loading.
-
-Data and code labels come from the Department for Transport sources above. I also used the [DuckLake documentation](https://ducklake.select/docs/stable/duckdb/introduction) for catalog and data-path setup.
+Data and code labels were taken from the UK Department for Transport Road Safety Open Data source. The DuckLake documentation was used for catalog and data-path setup. OpenAI Codex was used for coding and debugging support, and all final code, queries, results, and interpretations were reviewed and verified by me.

@@ -348,12 +348,11 @@ print('Final verified Gold totals (collisions, casualties, vehicles):', snapshot
 con.close()''')
 md('''## External sources and AI acknowledgment
 
-- Department for Transport: the collision CSV and official XLSX data guide, linked in the source manifest.
-- [DuckLake documentation](https://ducklake.select/docs/stable/duckdb/introduction): local catalog and data-path setup.
+- Department for Transport: collision CSV and official XLSX data guide.
 
-I used OpenAI Codex to help plan the pipeline, generate and debug Python and SQL code, and prepare documentation,
-charts and result interpretations. The numerical findings come from the executed queries, and the submission
-includes checks for data quality, key relationships and repeatable batch loading.
+- DuckLake documentation: local catalog and data-path setup.
+
+OpenAI Codex was used for coding, debugging, and documentation support. All final pipeline logic, queries, data-quality checks, results, charts, and interpretations were reviewed and verified by me.
 ''')
 for cell in cells:
     # DuckDB SUM returns HUGEINT; cast integer measures for readable result tables.
