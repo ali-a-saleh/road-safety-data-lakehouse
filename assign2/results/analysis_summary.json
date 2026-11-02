@@ -1,0 +1,20 @@
+{
+  "source_collisions": 100927,
+  "source_casualties": 128272,
+  "categories": [
+    "Trend",
+    "Comparison and Ranking",
+    "Part-to-Whole",
+    "Distribution"
+  ],
+  "interpretation_words": {
+    "task1": 136,
+    "task2": 133,
+    "task3": 118,
+    "task4": 121
+  },
+  "gold_integrity_violations": 0,
+  "gold_only_retrieval": true,
+  "final_charts": 4,
+  "calendar_days": 366
+}

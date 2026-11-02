@@ -1,0 +1,8 @@
+{
+  "clean_output_run_passed": true,
+  "all_prior_outputs_removed": true,
+  "hw1_local_catalog_available": false,
+  "only_submitted_gold_snapshot_used": true,
+  "all_result_csvs_identical": true,
+  "notebook_errors": 0
+}

@@ -1,0 +1,14 @@
+check,violations
+fact_collision: nonnull unique primary key,0
+dim_date: nonnull unique primary key,0
+dim_location: nonnull unique primary key,0
+dim_road: nonnull unique primary key,0
+dim_severity: nonnull unique primary key,0
+fact -> dim_date: no missing references,0
+fact -> dim_location: no missing references,0
+fact -> dim_road: no missing references,0
+fact -> dim_severity: no missing references,0
+all records in 2024; positive integer measures; one collision per fact,0
+severity categories exactly Fatal/Serious/Slight,0
+four dimension joins preserve fact row count,0
+complete 2024 calendar coverage (366 days),0
