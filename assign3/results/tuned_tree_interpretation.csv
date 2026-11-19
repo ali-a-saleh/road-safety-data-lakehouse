@@ -1,0 +1,80 @@
+encoded_feature,impurity_importance
+categories__police_force_Metropolitan Police,0.3672478211033951
+categories__police_force_Police Scotland,0.20755162559116277
+categories__speed_label_60 mph,0.14428855704380358
+categories__road_type_Unknown/missing,0.14173088890451369
+categories__road_type_Roundabout,0.0901368979006629
+categories__speed_label_30 mph,0.022909292199316724
+categories__road_type_Single carriageway,0.02230171886366759
+categories__month_01,0.001589721791346051
+categories__month_09,0.0013215799467499233
+categories__month_11,0.0009218966553816256
+categories__speed_label_40 mph,0.0
+categories__speed_label_20 mph,0.0
+categories__road_type_Slip road,0.0
+categories__road_type_One way street,0.0
+categories__road_type_Dual carriageway,0.0
+categories__area_type_Unknown/unallocated,0.0
+categories__area_type_Rural,0.0
+categories__speed_label_Unknown/missing,0.0
+categories__speed_label_70 mph,0.0
+categories__speed_label_50 mph,0.0
+categories__area_type_Urban,0.0
+categories__police_force_Bedfordshire,0.0
+categories__police_force_Avon and Somerset,0.0
+categories__police_force_Derbyshire,0.0
+categories__police_force_Devon and Cornwall,0.0
+categories__police_force_Dorset,0.0
+categories__police_force_Durham,0.0
+categories__police_force_Cheshire,0.0
+categories__police_force_City of London,0.0
+categories__police_force_Cleveland,0.0
+categories__police_force_Cambridgeshire,0.0
+categories__police_force_Greater Manchester,0.0
+categories__police_force_Gwent,0.0
+categories__police_force_Hertfordshire,0.0
+categories__police_force_Hampshire,0.0
+categories__police_force_Kent,0.0
+categories__police_force_Lancashire,0.0
+categories__police_force_Leicestershire,0.0
+categories__police_force_Humberside,0.0
+categories__police_force_Lincolnshire,0.0
+categories__police_force_Merseyside,0.0
+categories__police_force_Norfolk,0.0
+categories__police_force_North Wales,0.0
+categories__police_force_Dyfed-Powys,0.0
+categories__police_force_Essex,0.0
+categories__police_force_Gloucestershire,0.0
+categories__police_force_Cumbria,0.0
+categories__police_force_Nottinghamshire,0.0
+categories__police_force_Northumbria,0.0
+categories__police_force_Northamptonshire,0.0
+categories__police_force_North Yorkshire,0.0
+categories__police_force_Suffolk,0.0
+categories__police_force_Surrey,0.0
+categories__police_force_South Yorkshire,0.0
+categories__police_force_South Wales,0.0
+categories__police_force_Thames Valley,0.0
+categories__police_force_Warwickshire,0.0
+categories__police_force_West Midlands,0.0
+categories__police_force_West Mercia,0.0
+categories__police_force_West Yorkshire,0.0
+categories__police_force_Wiltshire,0.0
+categories__police_force_Sussex,0.0
+categories__police_force_Staffordshire,0.0
+categories__month_03,0.0
+categories__month_02,0.0
+categories__month_04,0.0
+categories__month_05,0.0
+categories__month_07,0.0
+categories__month_06,0.0
+categories__month_08,0.0
+categories__month_10,0.0
+categories__month_12,0.0
+categories__weekday_0,0.0
+categories__weekday_1,0.0
+categories__weekday_2,0.0
+categories__weekday_3,0.0
+categories__weekday_4,0.0
+categories__weekday_5,0.0
+categories__weekday_6,0.0

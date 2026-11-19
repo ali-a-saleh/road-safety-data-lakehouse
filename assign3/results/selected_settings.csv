@@ -1,0 +1,3 @@
+technique,best_parameters,mean_validation_f1,candidates,folds
+Logistic Regression,"{""model__C"": 0.1, ""model__class_weight"": ""balanced""}",0.41075302136354175,9,5
+Decision Tree,"{""model__class_weight"": ""balanced"", ""model__max_depth"": 4}",0.41081841634106386,9,5

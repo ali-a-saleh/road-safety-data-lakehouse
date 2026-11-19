@@ -1,0 +1,9 @@
+collision_id,road_type,speed_label,area_type,police_force,month,weekday,actual,predicted,probability_severe,error,false_negative,false_positive,wrong_class_confidence
+2024010487833,Dual carriageway,30 mph,Urban,Metropolitan Police,01,0,1,0,0.0,True,True,False,1.0
+2024010487849,Single carriageway,60 mph,Urban,Metropolitan Police,01,0,1,0,0.0,True,True,False,1.0
+2024010488490,Slip road,30 mph,Urban,Metropolitan Police,01,3,1,0,0.0,True,True,False,1.0
+2024010490006,Roundabout,30 mph,Urban,Metropolitan Police,01,5,1,0,0.0,True,True,False,1.0
+2024010490433,Dual carriageway,50 mph,Urban,Metropolitan Police,01,0,1,0,0.0,True,True,False,1.0
+2024010490686,Slip road,30 mph,Urban,Metropolitan Police,01,2,1,0,0.0,True,True,False,1.0
+2024010491100,Roundabout,30 mph,Rural,Metropolitan Police,01,3,0,1,1.0,True,False,True,1.0
+2024010491624,Dual carriageway,40 mph,Urban,Metropolitan Police,01,1,1,0,0.0,True,True,False,1.0

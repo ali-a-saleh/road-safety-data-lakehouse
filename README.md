@@ -16,3 +16,11 @@ Bronze/Silver/Gold layers, data quality checks and four analytical questions.
 Four distinct analyses of the Assignment 1 Gold data: trend, comparison and ranking,
 part-to-whole, and distribution. Includes descriptive measures, four charts, numerical
 interpretations and independent calculation checks.
+
+## Assignment 3: Predictive Analytics
+
+[Project README](assign3/README.md) · [Executed notebook](assign3/road_safety_prediction.ipynb)
+
+Logistic Regression and Decision Tree Classification for recorded collision severity, with
+default baselines, a majority-class reference, training-only grid search, held-out evaluation,
+error analysis and independent metric checks.

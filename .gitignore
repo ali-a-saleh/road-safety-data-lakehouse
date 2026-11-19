@@ -5,6 +5,7 @@ assignment-extracted.txt
 assign1/data/
 assign1/lakehouse/
 assign2/data/
+assign3/data/
 __pycache__/
 *.py[cod]
 *$py.class

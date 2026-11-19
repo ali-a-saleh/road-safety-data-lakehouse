@@ -1,0 +1,15 @@
+road_type,area_type,collisions,errors,false_negatives,false_positives,error_rate,technique,meets_200_minimum
+Dual carriageway,Unknown/unallocated,1,1,0,1,1.0,Decision Tree,False
+Single carriageway,Unknown/unallocated,1,1,0,1,1.0,Decision Tree,False
+Dual carriageway,Rural,1236,854,30,824,0.6909385113268608,Decision Tree,True
+Single carriageway,Rural,4874,3308,13,3295,0.6787033237587198,Decision Tree,True
+Slip road,Rural,157,104,4,100,0.6624203821656051,Decision Tree,False
+One way street,Rural,22,14,1,13,0.6363636363636364,Decision Tree,False
+Single carriageway,Urban,9846,5888,470,5418,0.5980093438959984,Decision Tree,True
+Dual carriageway,Urban,1704,977,111,866,0.5733568075117371,Decision Tree,True
+Unknown/missing,Rural,21,11,1,10,0.5238095238095238,Decision Tree,False
+Slip road,Urban,190,89,13,76,0.46842105263157896,Decision Tree,False
+One way street,Urban,430,149,39,110,0.34651162790697676,Decision Tree,True
+Roundabout,Rural,412,91,82,9,0.220873786407767,Decision Tree,True
+Roundabout,Urban,802,126,107,19,0.1571072319201995,Decision Tree,True
+Unknown/missing,Urban,490,62,21,41,0.12653061224489795,Decision Tree,True

@@ -1,0 +1,7 @@
+feature,training_categories,unseen_test_categories
+road_type,6,0
+speed_label,7,0
+area_type,3,0
+police_force,44,0
+month,12,0
+weekday,7,0

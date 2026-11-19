@@ -1,0 +1,46 @@
+{
+  "seed": 42,
+  "test_fraction": 0.2,
+  "cv_folds": 5,
+  "scoring": "f1",
+  "features": [
+    "road_type",
+    "speed_label",
+    "area_type",
+    "police_force",
+    "month",
+    "weekday"
+  ],
+  "grids": {
+    "Logistic Regression": {
+      "model__C": [
+        0.1,
+        1.0,
+        10.0
+      ],
+      "model__class_weight": [
+        null,
+        "balanced",
+        {
+          "0": 1,
+          "1": 2
+        }
+      ]
+    },
+    "Decision Tree": {
+      "model__max_depth": [
+        4,
+        8,
+        12
+      ],
+      "model__class_weight": [
+        null,
+        "balanced",
+        {
+          "0": 1,
+          "1": 2
+        }
+      ]
+    }
+  }
+}

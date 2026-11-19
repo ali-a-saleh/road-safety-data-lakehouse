@@ -1,0 +1,15 @@
+road_type,area_type,collisions,errors,false_negatives,false_positives,error_rate,technique,meets_200_minimum
+Dual carriageway,Unknown/unallocated,1,1,0,1,1.0,Logistic Regression,False
+Single carriageway,Unknown/unallocated,1,1,0,1,1.0,Logistic Regression,False
+Single carriageway,Rural,4874,2747,238,2509,0.5636027903159623,Logistic Regression,True
+Dual carriageway,Rural,1236,636,91,545,0.5145631067961165,Logistic Regression,True
+One way street,Rural,22,9,1,8,0.4090909090909091,Logistic Regression,False
+Single carriageway,Urban,9846,3791,1198,2593,0.3850294535852123,Logistic Regression,True
+Dual carriageway,Urban,1704,556,235,321,0.32629107981220656,Logistic Regression,True
+Slip road,Rural,157,49,25,24,0.31210191082802546,Logistic Regression,False
+Roundabout,Rural,412,120,62,58,0.2912621359223301,Logistic Regression,True
+One way street,Urban,430,84,65,19,0.19534883720930232,Logistic Regression,True
+Unknown/missing,Rural,21,4,4,0,0.19047619047619047,Logistic Regression,False
+Slip road,Urban,190,34,21,13,0.17894736842105263,Logistic Regression,False
+Roundabout,Urban,802,128,106,22,0.1596009975062344,Logistic Regression,True
+Unknown/missing,Urban,490,32,32,0,0.0653061224489796,Logistic Regression,True
