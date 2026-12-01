@@ -1,0 +1,3 @@
+group,interface,assigned,completed,not_completed,rate,rate_pct,wilson_lower_pct,wilson_upper_pct
+A,Current,500,290,210,0.58,57.99999999999999,53.628945680355386,62.249064872259765
+B,Redesigned,500,325,175,0.65,65.0,60.719287100619525,69.05198268553391

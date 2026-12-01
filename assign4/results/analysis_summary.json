@@ -1,0 +1,47 @@
+{
+  "counts": [
+    {
+      "group": "A",
+      "interface": "Current",
+      "assigned": 500,
+      "completed": 290,
+      "not_completed": 210
+    },
+    {
+      "group": "B",
+      "interface": "Redesigned",
+      "assigned": 500,
+      "completed": 325,
+      "not_completed": 175
+    }
+  ],
+  "alpha": 0.05,
+  "direction": "B greater than A",
+  "rate_A": 0.58,
+  "rate_B": 0.65,
+  "difference": 0.07000000000000006,
+  "difference_pp": 7.000000000000006,
+  "relative_lift": 0.12068965517241391,
+  "pooled_z": 2.2745742679713445,
+  "primary_p": 0.011465740595985402,
+  "exact_p": 0.013536569609580017,
+  "difference_ci_95": [
+    0.009838363545711312,
+    0.1301616364542888
+  ],
+  "difference_ci_method": "unpooled Wald, two-sided",
+  "practical_margin": 0.05,
+  "practical_z": 0.6515660477517944,
+  "practical_p": 0.2573405782171132,
+  "one_sided_lower_95": 0.019510763102927653,
+  "recommendation": "continue testing",
+  "planning_A": 0.58,
+  "planning_B": 0.63,
+  "target_power": 0.8,
+  "sample_size_unrounded": 1180.9345034395235,
+  "sample_size_per_arm": 1181,
+  "power_at_500": 0.4889548164259367,
+  "power_target_null_margin": 0.0,
+  "probability_any_false_positive_20_independent_null_tests": 0.6415140775914581,
+  "counts_sha256": "7bb390fde41774c869ad3f75afd03d66a18449828e8f14484ab3855db4b51940"
+}

@@ -1,0 +1,3 @@
+question,null,alternative,direction,alpha
+Any improvement,pB - pA <= 0,pB - pA > 0,one-sided (B greater),0.05
+Above practical threshold,pB - pA <= 0.05,pB - pA > 0.05,one-sided (B greater),0.05

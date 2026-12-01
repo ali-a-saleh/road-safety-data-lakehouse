@@ -24,3 +24,10 @@ interpretations and independent calculation checks.
 Logistic Regression and Decision Tree Classification for recorded collision severity, with
 default baselines, a majority-class reference, training-only grid search, held-out evaluation,
 error analysis and independent metric checks.
+
+## Assignment 4: A/B Testing
+
+[Project README](assign4/README.md) · [Executed notebook](assign4/learning_platform_ab_test.ipynb)
+
+Randomized learning-platform experiment: completion-rate lift, a two-proportion test,
+exact randomization validation, confidence intervals, practical-threshold testing and power analysis.

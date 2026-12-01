@@ -1,0 +1,4 @@
+students_per_arm,total_students,approx_power,purpose
+500,1000,0.4889548164259367,Current experiment
+1180,2360,0.7997241644312815,One below required ceiling
+1181,2362,0.8000193198322262,Rounded-up target

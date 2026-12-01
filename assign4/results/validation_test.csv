@@ -1,0 +1,3 @@
+method,p_value,reject_at_005
+Normal approximation (pooled z),0.011465740595985402,True
+Exact conditional randomization,0.013536569609580017,True

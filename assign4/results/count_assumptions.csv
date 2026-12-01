@@ -1,0 +1,9 @@
+check,value,passes_count_check
+A observed completed,290.0,True
+A observed not completed,210.0,True
+B observed completed,325.0,True
+B observed not completed,175.0,True
+A expected completed under equality,307.5,True
+A expected not completed under equality,192.5,True
+B expected completed under equality,307.5,True
+B expected not completed under equality,192.5,True
