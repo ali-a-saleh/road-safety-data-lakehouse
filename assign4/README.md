@@ -1,8 +1,6 @@
-# Assignment 4: A/B Testing
+# Part 4: A/B test of a learning-platform redesign
 
-**CMPS 360 — Data Science Fundamentals**
-
-**Ali — as2304639**
+Course work: CMPS 360 Data Science Fundamentals, Assignment 4 (A/B Testing) · [Back to project overview](../README.md)
 
 The [executed notebook](learning_platform_ab_test.ipynb) analyzes the randomized learning-platform
 experiment supplied in the assignment. It contains all six required step headings, visible code outputs,

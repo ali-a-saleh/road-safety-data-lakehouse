@@ -1,8 +1,6 @@
-# Assignment 3: Predictive Analytics
+# Part 3: Predicting collision severity
 
-**CMPS 360 — Data Science Fundamentals**
-
-**Ali — as2304639**
+Course work: CMPS 360 Data Science Fundamentals, Assignment 3 (Predictive Analytics) · [Back to project overview](../README.md)
 
 The [executed notebook](road_safety_prediction.ipynb) answers one predictive question using exactly two
 techniques: **Logistic Regression** and **Decision Tree Classification**. It follows the assignment's six

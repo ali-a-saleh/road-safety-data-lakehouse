@@ -1,8 +1,6 @@
-# Assignment 1: Great Britain road collisions, 2024
+# Part 1: Incremental road-safety lakehouse (DuckLake)
 
-**CMPS 360 — Data Science Fundamentals**
-
-**Ali — as2304639**
+Course work: CMPS 360 Data Science Fundamentals, Assignment 1 (Data Engineering) · [Back to project overview](../README.md)
 
 I use DuckLake to build an incremental Bronze-to-Silver-to-Gold pipeline for police-recorded injury collisions. The submission includes the [executed notebook](road_safety_lakehouse.ipynb), four Gold-layer SQL answers, four charts, a star-schema diagram and data quality evidence.
 

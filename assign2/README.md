@@ -1,8 +1,6 @@
-# Assignment 2: Data Analytics
+# Part 2: Road-safety analytics on the Gold star schema
 
-**CMPS 360 — Data Science Fundamentals**
-
-**Ali — as2304639**
+Course work: CMPS 360 Data Science Fundamentals, Assignment 2 (Data Analytics) · [Back to project overview](../README.md)
 
 I analyze the **Assignment 1 Gold-layer star schema** for Great Britain road collisions in 2024. The
 [executed notebook](road_safety_analytics.ipynb) contains a four-row analytical plan and exactly four tasks.
