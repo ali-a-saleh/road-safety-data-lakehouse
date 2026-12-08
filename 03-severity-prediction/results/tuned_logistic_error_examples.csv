@@ -1,0 +1,9 @@
+collision_id,road_type,speed_label,area_type,police_force,month,weekday,actual,predicted,probability_severe,error,false_negative,false_positive,wrong_class_confidence
+2024010539058,Unknown/missing,30 mph,Urban,Metropolitan Police,10,2,1,0,0.1700019036098166,True,True,False,0.8299980963901834
+2024010559804,Unknown/missing,30 mph,Urban,Metropolitan Police,12,3,1,0,0.17799624920047738,True,True,False,0.8220037507995226
+2024010509483,Unknown/missing,30 mph,Urban,Metropolitan Police,05,4,1,0,0.17829193811805508,True,True,False,0.8217080618819449
+2024010505940,Unknown/missing,30 mph,Urban,Metropolitan Police,04,3,1,0,0.17914269331826352,True,True,False,0.8208573066817365
+2024010506816,Unknown/missing,30 mph,Urban,Metropolitan Police,04,3,1,0,0.17914269331826352,True,True,False,0.8208573066817365
+2024010499776,Unknown/missing,20 mph,Urban,Metropolitan Police,03,3,1,0,0.18109467874577506,True,True,False,0.818905321254225
+2024010546072,Unknown/missing,20 mph,Urban,Metropolitan Police,11,3,1,0,0.1815875110396675,True,True,False,0.8184124889603325
+2024010491138,Unknown/missing,20 mph,Urban,Metropolitan Police,01,2,1,0,0.1837394970034404,True,True,False,0.8162605029965596

@@ -2,11 +2,11 @@
 .python/
 .uv-cache/
 assignment-extracted.txt
-assign1/data/
-assign1/lakehouse/
-assign2/data/
-assign3/data/
-assign4/data/
+01-data-lakehouse/data/
+01-data-lakehouse/lakehouse/
+02-analytics/data/
+03-severity-prediction/data/
+04-ab-testing/data/
 __pycache__/
 *.py[cod]
 *$py.class

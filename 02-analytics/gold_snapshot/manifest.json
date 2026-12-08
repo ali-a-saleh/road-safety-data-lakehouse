@@ -1,0 +1,101 @@
+{
+  "origin": "Part 1 verified Gold star schema; no new analytical source data",
+  "source_assignment_commit": "87d5453",
+  "exported_at_utc": "2026-11-02T20:26:52.421473+00:00",
+  "source_grain": "One valid police-recorded personal-injury collision on a public road in Great Britain",
+  "scope": "Calendar year 2024",
+  "analytical_source": "Department for Transport collision extract",
+  "source_files": {
+    "collisions_2024.csv": {
+      "url": "https://data.dft.gov.uk/road-accidents-safety-data/dft-road-casualty-statistics-collision-2024.csv",
+      "accessed_at_utc": "2026-10-14T07:57:19.019457+00:00",
+      "bytes": 19208488,
+      "sha256": "32a78f4662e309160f37b1ea2b82017e85e07b62a022d680da7140e88706a17c",
+      "access_date_note": "Initial project download timestamp recovered from local file modification time."
+    },
+    "data_guide.xlsx": {
+      "url": "https://assets.publishing.service.gov.uk/media/6ab2a71d997a4b2950cced58/dft-road-casualty-statistics-road-safety-open-dataset-data-guide-2025.xlsx",
+      "accessed_at_utc": "2026-10-14T07:57:20.047195+00:00",
+      "bytes": 85112,
+      "sha256": "51b08606ef3dad1ae5d4c8726241b022fc8e4bbdc910ef0e5cc2fb92b054fc12",
+      "access_date_note": "Initial project download timestamp recovered from local file modification time."
+    }
+  },
+  "tables": [
+    {
+      "table": "gold.fact_collision",
+      "file": "fact_collision.parquet",
+      "rows": 100927,
+      "columns": [
+        "collision_id",
+        "date_key",
+        "location_key",
+        "road_key",
+        "severity_key",
+        "collision_count",
+        "casualty_count",
+        "vehicle_count",
+        "load_id",
+        "load_date"
+      ],
+      "bytes": 605534,
+      "sha256": "6f081e1c0a3a140bdb0a79d53d029e081710fabf62ee3210c72bf76ac2b911ea"
+    },
+    {
+      "table": "gold.dim_date",
+      "file": "dim_date.parquet",
+      "rows": 366,
+      "columns": [
+        "date_key",
+        "full_date",
+        "year",
+        "month_number",
+        "month_name"
+      ],
+      "bytes": 2954,
+      "sha256": "4dd9c850480c543567a52fa0ca3b215764c3e9ad9582897f400f510917d4af86"
+    },
+    {
+      "table": "gold.dim_location",
+      "file": "dim_location.parquet",
+      "rows": 90,
+      "columns": [
+        "location_key",
+        "police_code",
+        "area_code",
+        "police_force",
+        "area_type"
+      ],
+      "bytes": 1829,
+      "sha256": "7fe6e7c5fe9d11b0f2917b5f9ee8b3b2aa64b4b03634485c8bb57e38a476b9bd"
+    },
+    {
+      "table": "gold.dim_road",
+      "file": "dim_road.parquet",
+      "rows": 36,
+      "columns": [
+        "road_key",
+        "road_code",
+        "road_type",
+        "speed_limit_mph",
+        "speed_label"
+      ],
+      "bytes": 1446,
+      "sha256": "b596145868f3be40091dbf736d29bcc35580e590c5af821948e350cc94b19df2"
+    },
+    {
+      "table": "gold.dim_severity",
+      "file": "dim_severity.parquet",
+      "rows": 3,
+      "columns": [
+        "severity_key",
+        "severity",
+        "fatal_or_serious"
+      ],
+      "bytes": 546,
+      "sha256": "ceb0fb035e9141b160dc9d139eba1c8bcc6c59c92cb001d0800b7117238965fd"
+    }
+  ],
+  "pk_fk_violations": 0,
+  "note": "These are unchanged exports of Part 1 Gold tables, including fact load_id/load_date."
+}

@@ -1,0 +1,30 @@
+{
+  "seed": 42,
+  "predictors": [
+    "road_type",
+    "speed_label",
+    "area_type",
+    "police_force",
+    "month",
+    "weekday"
+  ],
+  "target": "severe: fatal/serious=1; slight=0",
+  "population": 100927,
+  "train_size": 80741,
+  "test_size": 20186,
+  "training_positive": 20055,
+  "test_positive": 5014,
+  "majority_reference_class": 0,
+  "techniques": [
+    "Logistic Regression",
+    "Decision Tree"
+  ],
+  "candidates_per_model": 9,
+  "cv_folds": 5,
+  "selection_metric": "positive-class F1",
+  "selection_uses_test": false,
+  "recommended_technique": "Decision Tree",
+  "source_gold_manifest_sha256": "d4273f834a918fb45ee1fdb0b9e64856e68936e7636303bbf0d5f3ed0dcb2b6d",
+  "source_assignment2_commit": "9ebf54f",
+  "gold_integrity_violations": 0
+}

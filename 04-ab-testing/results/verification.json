@@ -1,0 +1,17 @@
+{
+  "executed_code_cells": 9,
+  "execution_errors": 0,
+  "step_headings": 6,
+  "saved_chart_outputs": 4,
+  "source_counts_verified": true,
+  "primary_z_verified_with_python_normaldist": true,
+  "exact_p_verified_by_integer_combinatorics": true,
+  "exact_p_matches_fisher_exact": true,
+  "wilson_intervals_verified_by_score_inversion": true,
+  "difference_interval_and_margin_test_verified": true,
+  "sample_size_verified_by_numerical_power_root": true,
+  "sample_size_per_arm": 1181,
+  "recommendation": "continue testing",
+  "power_question_distinguished_from_practical_margin": true,
+  "notebook_sha256": "b9c0c0e166bc9ff41f35240f0c9db967304dac6f6e4a5703a9000f9ff11f9a90"
+}
